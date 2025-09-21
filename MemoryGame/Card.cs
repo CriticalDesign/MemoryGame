@@ -5,6 +5,10 @@ using Microsoft.Xna.Framework.Audio;
 
 namespace MemoryGame
 {
+
+    /*
+     * If you're working on the AI assignment, you shouldn't need to make any changes in here.
+     */
     class Card
     {
         private bool _isFlipped;
